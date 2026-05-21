@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Occhiali da sole</title>
+  <desc id="desc">Occhiali da sole premium su fondo caldo</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#16140f"/>
+      <stop offset="1" stop-color="#51664d"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#2b1d16"/>
+      <stop offset="1" stop-color="#10100d"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <circle cx="188" cy="110" r="132" fill="#b88945" opacity=".2"/>
+  <path d="M150 344 C224 258 332 250 410 322 C440 348 462 348 490 322 C568 250 676 258 750 344" fill="none" stroke="#b88945" stroke-width="18" stroke-linecap="round"/>
+  <rect x="170" y="240" width="250" height="154" rx="76" fill="url(#lens)" stroke="#b88945" stroke-width="22"/>
+  <rect x="480" y="240" width="250" height="154" rx="76" fill="url(#lens)" stroke="#b88945" stroke-width="22"/>
+  <path d="M224 270 C270 250 320 250 365 272" fill="none" stroke="#fffaf0" stroke-width="8" opacity=".38" stroke-linecap="round"/>
+  <path d="M536 270 C582 250 632 250 677 272" fill="none" stroke="#fffaf0" stroke-width="8" opacity=".38" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Occhiali per bambini</title>
+  <desc id="desc">Occhiali per bambini colorati ma eleganti</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#dce5d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <circle cx="170" cy="132" r="96" fill="#51664d" opacity=".18"/>
+  <circle cx="740" cy="410" r="118" fill="#6f2639" opacity=".12"/>
+  <rect x="180" y="236" width="236" height="146" rx="70" fill="none" stroke="#51664d" stroke-width="24"/>
+  <rect x="484" y="236" width="236" height="146" rx="70" fill="none" stroke="#51664d" stroke-width="24"/>
+  <path d="M416 310 C442 286 458 286 484 310" fill="none" stroke="#51664d" stroke-width="16" stroke-linecap="round"/>
+  <path d="M148 308 L82 282 M752 308 L818 282" fill="none" stroke="#51664d" stroke-width="16" stroke-linecap="round"/>
+  <path d="M228 268 C272 250 320 250 364 270 M532 268 C576 250 624 250 668 270" fill="none" stroke="#fffaf0" stroke-width="8" opacity=".65" stroke-linecap="round"/>
+</svg>

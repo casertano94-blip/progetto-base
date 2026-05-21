@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Lenti progressive</title>
+  <desc id="desc">Occhiali con lenti progressive e riflesso morbido</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#e7ddc9"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffffff" opacity=".82"/>
+      <stop offset=".52" stop-color="#d8eadf" opacity=".72"/>
+      <stop offset="1" stop-color="#b88945" opacity=".24"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <path d="M88 452 C280 384 590 424 812 334" fill="none" stroke="#51664d" stroke-width="34" opacity=".12" stroke-linecap="round"/>
+  <rect x="170" y="228" width="250" height="164" rx="72" fill="url(#lens)" stroke="#16140f" stroke-width="20"/>
+  <rect x="480" y="228" width="250" height="164" rx="72" fill="url(#lens)" stroke="#16140f" stroke-width="20"/>
+  <path d="M420 310 C444 292 456 292 480 310" fill="none" stroke="#16140f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M138 312 L76 282 M762 312 L824 282" fill="none" stroke="#16140f" stroke-width="14" stroke-linecap="round"/>
+  <path d="M214 276 H374 M526 276 H686" stroke="#fffaf0" stroke-width="7" opacity=".78" stroke-linecap="round"/>
+  <path d="M236 334 H352 M548 334 H664" stroke="#51664d" stroke-width="6" opacity=".28" stroke-linecap="round"/>
+</svg>

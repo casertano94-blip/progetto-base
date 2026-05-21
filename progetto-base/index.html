@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nome Ottica | Città</title>
+    <meta name="description" content="Nome Ottica: occhiali da vista, da sole, lenti progressive, consulenza personalizzata e montature di qualità nel cuore della città.">
+    <meta property="og:title" content="Nome Ottica">
+    <meta property="og:description" content="Ottica boutique con consulenza personalizzata, montature ricercate e servizi per la vista.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero-boutique.png">
+    <meta name="theme-color" content="#F7F4EF">
+    <link rel="preload" as="image" href="assets/hero-boutique.webp" type="image/webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Optician",
+        "name": "Nome Ottica",
+        "description": "Ottica indipendente con consulenza personalizzata, occhiali da vista, occhiali da sole, lenti oftalmiche e assistenza.",
+        "telephone": "+39 000 000 0000",
+        "email": "info@nomeottica.it",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Roma, 1",
+          "postalCode": "00000",
+          "addressLocality": "Città",
+          "addressRegion": "XX",
+          "addressCountry": "IT"
+        },
+        "image": "assets/hero-boutique.png"
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+    <nav class="navbar" id="navbar" aria-label="Navigazione principale">
+      <a href="#hero" class="nav-logo" aria-label="Nome Ottica, torna in cima">
+        <img src="assets/logo-nome-ottica.svg" alt="Nome Ottica" width="620" height="230">
+      </a>
+      <ul class="nav-links">
+        <li class="nav-item has-dropdown">
+          <a href="#occhiali" aria-haspopup="true">Occhiali da sole</a>
+          <div class="nav-dropdown" role="menu">
+            <div class="dropdown-col">
+              <p>Occhiali</p>
+              <a href="#occhiali">Acquista tutto</a>
+              <a href="#occhiali">I più venduti</a>
+              <a href="#occhiali">Nuovo</a>
+              <a href="#occhiali">Uomo</a>
+              <a href="#occhiali">Donna</a>
+            </div>
+            <div class="dropdown-col">
+              <p>Stile</p>
+              <a href="#occhiali">Classici eleganti</a>
+              <a href="#occhiali">Design ricercati</a>
+              <a href="#contatti">Consulenza look</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#occhiali" aria-haspopup="true">Occhiali da vista</a>
+          <div class="nav-dropdown" role="menu">
+            <div class="dropdown-col">
+              <p>Occhiali</p>
+              <a href="#occhiali">Acquista tutto</a>
+              <a href="#occhiali">I più venduti</a>
+              <a href="#occhiali">Nuovo</a>
+              <a href="#occhiali">Uomo</a>
+              <a href="#occhiali">Donna</a>
+            </div>
+            <div class="dropdown-col">
+              <p>Scelta guidata</p>
+              <a href="#servizi">Controllo visivo</a>
+              <a href="#contatti">Prenota una consulenza</a>
+              <a href="#chisiamo">Metodo boutique</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#occhiali" aria-haspopup="true">Accessori</a>
+          <div class="nav-dropdown" role="menu">
+            <div class="dropdown-col">
+              <p>Cura occhiali</p>
+              <a href="#occhiali">Astucci</a>
+              <a href="#occhiali">Catenelle</a>
+              <a href="#servizi">Pulizia e manutenzione</a>
+            </div>
+            <div class="dropdown-col">
+              <p>Dettagli</p>
+              <a href="#occhiali">Clip-on</a>
+              <a href="#occhiali">Ricambi selezionati</a>
+              <a href="#contatti">Richiedi disponibilità</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-dropdown">
+          <a href="#servizi" aria-haspopup="true">Servizi</a>
+          <div class="nav-dropdown nav-dropdown-right" role="menu">
+            <div class="dropdown-col">
+              <p>In negozio</p>
+              <a href="#servizi">Consulenza visiva</a>
+              <a href="#servizi">Selezione montature</a>
+              <a href="#servizi">Lenti su misura</a>
+            </div>
+            <div class="dropdown-col">
+              <p>Assistenza</p>
+              <a href="#servizi">Regolazioni</a>
+              <a href="#servizi">Manutenzione</a>
+              <a href="#contatti">Prenota ora</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <a href="#contatti" class="nav-cta">Prenota</a>
+      <button class="hamburger" id="hamburger" aria-label="Apri menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Menu mobile">
+      <button class="mobile-nav-close" id="mobileNavClose" aria-label="Chiudi menu">×</button>
+      <details>
+        <summary>Occhiali da sole</summary>
+        <a href="#occhiali">Acquista tutto</a>
+        <a href="#occhiali">I più venduti</a>
+        <a href="#occhiali">Nuovo</a>
+        <a href="#occhiali">Uomo</a>
+        <a href="#occhiali">Donna</a>
+      </details>
+      <details>
+        <summary>Occhiali da vista</summary>
+        <a href="#occhiali">Acquista tutto</a>
+        <a href="#occhiali">I più venduti</a>
+        <a href="#occhiali">Nuovo</a>
+        <a href="#occhiali">Uomo</a>
+        <a href="#occhiali">Donna</a>
+      </details>
+      <details>
+        <summary>Accessori</summary>
+        <a href="#occhiali">Astucci</a>
+        <a href="#occhiali">Clip-on</a>
+        <a href="#servizi">Pulizia e manutenzione</a>
+      </details>
+      <details>
+        <summary>Servizi</summary>
+        <a href="#servizi">Consulenza visiva</a>
+        <a href="#servizi">Lenti su misura</a>
+        <a href="#contatti">Prenota ora</a>
+      </details>
+    </div>
+
+    <main id="contenuto">
+      <section class="hero" id="hero" aria-label="Benvenuti">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="hero-eyebrow">Nel cuore della città</p>
+          <h1 class="hero-title">Vedi il mondo<br>con <em>stile</em><br>e precisione</h1>
+          <p class="hero-sub">Occhiali da vista, da sole e lenti selezionati con cura. Consulenza personalizzata, montature ricercate e un servizio che mette davvero a fuoco le tue esigenze.</p>
+          <div class="hero-actions">
+            <a href="#occhiali" class="btn-primary">Scopri i modelli</a>
+            <a href="#contatti" class="btn-ghost">Prenota una visita</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="assets/hero-boutique.webp" alt="" width="1536" height="1024">
+        </div>
+      </section>
+
+      <section class="services" id="servizi" aria-labelledby="services-title">
+        <div class="section-head reveal">
+          <p class="section-label">I nostri servizi</p>
+          <h2 class="section-title" id="services-title">Tutto per la <em>tua vista</em></h2>
+          <p class="section-sub">Dalla scelta della montatura alla regolazione finale, ti seguiamo con attenzione, gusto e precisione.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">01</div>
+            <h3>Consulenza visiva</h3>
+            <p>Ascolto delle abitudini, delle esigenze quotidiane e dello stile personale prima della scelta.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">02</div>
+            <h3>Selezione montature</h3>
+            <p>Montature classiche, contemporanee e ricercate, scelte per qualità, design e comfort.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">03</div>
+            <h3>Lenti su misura</h3>
+            <p>Soluzioni monofocali, progressive e trattamenti pensati per nitidezza e benessere visivo.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">04</div>
+            <h3>Assistenza e cura</h3>
+            <p>Regolazioni, manutenzione e consigli pratici per far durare meglio i tuoi occhiali.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="models" id="occhiali" aria-label="Modelli di occhiali">
+        <div class="section-head reveal">
+          <p class="section-label">Occhiali</p>
+          <h2 class="section-title">Modelli pensati per ogni modo di vedere.</h2>
+          <p class="section-sub">Montature, lenti e dettagli selezionati con cura per accompagnare il tuo volto, il tuo ritmo e il tuo modo di vivere la città.</p>
+        </div>
+
+        <div class="stack-wrap">
+          <article class="model-card reveal">
+            <div class="model-media">
+              <img src="assets/model-vista.svg" alt="Occhiali da vista eleganti" width="900" height="560" loading="lazy">
+            </div>
+            <div class="model-copy">
+              <span>01 / 05</span>
+              <h3>Occhiali da vista</h3>
+              <p>Montature leggere, proporzionate e confortevoli per lavoro, lettura e vita quotidiana.</p>
+              <a class="btn-card" href="#contatti">Prenota una consulenza</a>
+            </div>
+          </article>
+
+          <article class="model-card reveal">
+            <div class="model-media">
+              <img src="assets/model-sole.svg" alt="Occhiali da sole premium" width="900" height="560" loading="lazy">
+            </div>
+            <div class="model-copy">
+              <span>02 / 05</span>
+              <h3>Occhiali da sole</h3>
+              <p>Protezione UV, carattere e materiali selezionati per la luce della città e il tempo libero.</p>
+              <a class="btn-card" href="#contatti">Scopri di più</a>
+            </div>
+          </article>
+
+          <article class="model-card reveal">
+            <div class="model-media">
+              <img src="assets/model-progressive.svg" alt="Lenti progressive con montatura elegante" width="900" height="560" loading="lazy">
+            </div>
+            <div class="model-copy">
+              <span>03 / 05</span>
+              <h3>Lenti progressive</h3>
+              <p>Passare da vicino a lontano con naturalezza, stabilità e comfort visivo.</p>
+              <a class="btn-card" href="#contatti">Prenota una consulenza</a>
+            </div>
+          </article>
+
+          <article class="model-card reveal">
+            <div class="model-media">
+              <img src="assets/model-premium.svg" alt="Montatura premium con dettagli in ottone" width="900" height="560" loading="lazy">
+            </div>
+            <div class="model-copy">
+              <span>04 / 05</span>
+              <h3>Montature premium</h3>
+              <p>Design ricercato, finiture curate e una presenza elegante senza risultare eccessiva.</p>
+              <a class="btn-card" href="#contatti">Scopri di più</a>
+            </div>
+          </article>
+
+          <article class="model-card reveal">
+            <div class="model-media">
+              <img src="assets/model-bambini.svg" alt="Occhiali per bambini resistenti ed eleganti" width="900" height="560" loading="lazy">
+            </div>
+            <div class="model-copy">
+              <span>05 / 05</span>
+              <h3>Occhiali per bambini</h3>
+              <p>Montature resistenti, comode e piacevoli da indossare, scelte con attenzione a volto e abitudini.</p>
+              <a class="btn-card" href="#contatti">Prenota una consulenza</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="chisiamo" aria-labelledby="about-title">
+        <div class="about-img about-map reveal">
+          <iframe
+            title="Mappa di Nome Ottica"
+            src="https://www.google.com/maps?q=Nome%20Ottica%20Via%20Roma%201%2000000%20Citt%C3%A0&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            tabindex="-1"
+            aria-hidden="true"></iframe>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Nome%20Ottica%20Via%20Roma%201%2000000%20Citt%C3%A0" target="_blank" rel="noopener" aria-label="Apri Nome Ottica su Google Maps">
+            <span class="map-badge">Apri su Google Maps</span>
+          </a>
+        </div>
+        <div class="reveal">
+          <p class="section-label">Chi siamo</p>
+          <h2 class="section-title" id="about-title">Il tuo ottico di fiducia<br>nel cuore della <em>città</em></h2>
+          <p class="section-sub">Nome Ottica è un indirizzo locale dove qualità, tecnologia, cordialità e gusto convivono in modo naturale.</p>
+          <p class="section-sub">Le recensioni raccontano un servizio attento, competente e gentile: un luogo dove sentirti seguito davvero nella scelta.</p>
+          <div class="about-numbers">
+            <div class="about-num"><strong>4.8</strong><span>rating Google</span></div>
+            <div class="about-num"><strong>20+</strong><span>anni di fiducia</span></div>
+            <div class="about-num"><strong>5★</strong><span>recensioni clienti</span></div>
+            <div class="about-num"><strong>100%</strong><span>consulenza personale</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews" id="recensioni" aria-labelledby="reviews-title">
+        <div class="reviews-carousel reveal">
+          <div class="reviews-nav">
+            <div>
+              <p class="section-label">Cosa dicono di noi</p>
+              <h2 class="section-title" id="reviews-title">Le loro <em>parole</em></h2>
+            </div>
+            <div class="rev-arrows" role="group" aria-label="Navigazione recensioni">
+              <button class="rev-arrow" id="revPrev" type="button" aria-label="Recensione precedente">←</button>
+              <button class="rev-arrow" id="revNext" type="button" aria-label="Recensione successiva">→</button>
+            </div>
+          </div>
+
+          <div class="reviews-track-wrap">
+            <ul class="reviews-track reviews-list" id="reviewsTrack">
+              <li class="review-card" aria-label="Recensione di Marco La Delfa">
+                <div class="review-quote" aria-hidden="true">"</div>
+                <div class="review-stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+                <p class="review-text">Eccellente negozio di ottica. Grande assortimento di qualità e design, servizio impeccabile.</p>
+                <p class="review-author">Marco La Delfa</p>
+              </li>
+              <li class="review-card" aria-label="Recensione di Giovanni Francesco Ruggiero">
+                <div class="review-quote" aria-hidden="true">"</div>
+                <div class="review-stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+                <p class="review-text">Sempre aggiornati sulle nuove tecnologie, attentissimi alla qualità, gentili e disponibili.</p>
+                <p class="review-author">Giovanni Francesco Ruggiero</p>
+              </li>
+              <li class="review-card" aria-label="Recensione di Alfonso Maria Gallo">
+                <div class="review-quote" aria-hidden="true">"</div>
+                <div class="review-stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+                <p class="review-text">Tantissima competenza e cordialità. Diventerà il vostro ottico di fiducia.</p>
+                <p class="review-author">Alfonso Maria Gallo</p>
+              </li>
+              <li class="review-card" aria-label="Recensione di Carmina Sacco">
+                <div class="review-quote" aria-hidden="true">"</div>
+                <div class="review-stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+                <p class="review-text">Nel cuore della città, dove sentirti davvero a tuo agio.</p>
+                <p class="review-author">Carmina Sacco</p>
+              </li>
+              <li class="review-card" aria-label="Recensione di Alexander Sciarra">
+                <div class="review-quote" aria-hidden="true">"</div>
+                <div class="review-stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+                <p class="review-text">Brave e cortesi. Un’esperienza positiva, curata e professionale.</p>
+                <p class="review-author">Alexander Sciarra</p>
+              </li>
+              <li class="review-card" aria-label="Recensione cliente">
+                <div class="review-quote" aria-hidden="true">"</div>
+                <div class="review-stars" role="img" aria-label="5 stelle su 5">★★★★★</div>
+                <p class="review-text">Finalmente un’ottica dove ti seguono davvero nella scelta.</p>
+                <p class="review-author">Cliente Google</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-cta" id="contatti" aria-labelledby="cta-title">
+        <p class="section-label">Vieni a trovarci</p>
+        <h2 class="section-title reveal" id="cta-title">Prenota la tua <em>consulenza</em></h2>
+        <p class="reveal">Chiama, scrivi o passa direttamente in negozio. Il nostro team è pronto ad accoglierti.</p>
+        <div class="contact-actions reveal">
+          <a href="tel:+390000000000" class="btn-ghost">Chiama ora</a>
+          <a href="mailto:info@nomeottica.it" class="btn-primary">Scrivici</a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer" aria-label="Piè di pagina">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img class="footer-logo-mark" src="assets/logo-nome-ottica.svg" alt="Nome Ottica" width="620" height="230" loading="lazy">
+          <p>Nel cuore della città, il tuo ottico di fiducia. Qualità, stile e cura per la tua vista.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Facebook">f</a>
+            <a href="#" class="social-icon" aria-label="Instagram">◎</a>
+            <a href="tel:+390000000000" class="social-icon" aria-label="Telefono">☎</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Link rapidi</h3>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#servizi">Servizi</a></li>
+            <li><a href="#occhiali">Occhiali</a></li>
+            <li><a href="#recensioni">Recensioni</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contatti</h3>
+          <ul class="footer-info">
+            <li><span class="fi" aria-hidden="true">⌖</span><span>Via Roma, 1<br>00000 Città</span></li>
+            <li><span class="fi" aria-hidden="true">☎</span><a href="tel:+390000000000">+39 000 000 0000</a></li>
+            <li><span class="fi" aria-hidden="true">@</span><a href="mailto:info@nomeottica.it">info@nomeottica.it</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Orari</h3>
+          <div class="footer-hours">
+            <p><strong>Lunedì - Sabato</strong><br>09:30 - 20:00</p>
+            <p>Per confermare gli orari aggiornati consigliamo di chiamare il negozio.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Nome Ottica. Tutti i diritti riservati.</span>
+        <span>Città · Centro · Eyewear boutique</span>
+      </div>
+    </footer>
+
+    <script src="script.js?v=20260521-marquee"></script>
+  </body>
+</html>
