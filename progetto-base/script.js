@@ -3,6 +3,62 @@ const hamburger = document.getElementById("hamburger");
 const mobileNav = document.getElementById("mobileNav");
 const mobileNavClose = document.getElementById("mobileNavClose");
 
+const injectMobileServicesSlider = () => {
+  if (document.getElementById("mobile-services-slider-style")) return;
+
+  const style = document.createElement("style");
+  style.id = "mobile-services-slider-style";
+  style.textContent = `
+    @media (max-width: 768px) {
+      .services {
+        overflow-x: hidden;
+      }
+
+      .services .section-head {
+        margin-bottom: 36px;
+      }
+
+      .services-grid {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        scroll-snap-type: x proximity;
+        scroll-padding-left: 5%;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-x pan-y;
+        overscroll-behavior-x: contain;
+        margin-left: -5%;
+        margin-right: -5%;
+        padding: 4px 5% 18px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+
+      .services-grid::-webkit-scrollbar {
+        display: none;
+      }
+
+      .service-card {
+        flex: 0 0 min(78vw, 340px);
+        min-width: min(78vw, 340px);
+        scroll-snap-align: start;
+        scroll-snap-stop: normal;
+        padding: 30px 24px;
+        transform: translateZ(0);
+      }
+
+      .service-card:hover {
+        transform: none;
+      }
+    }
+  `;
+
+  document.head.appendChild(style);
+};
+
+injectMobileServicesSlider();
+
 const closeMobileNav = () => {
   mobileNav.classList.remove("open");
   hamburger.setAttribute("aria-expanded", "false");
